@@ -24,6 +24,7 @@ ext["log4j2.version"] = "2.25.5"
 ext["logback.version"] = "1.5.34"
 ext["micrometer.version"] = "1.16.6"
 ext["netty.version"] = "4.2.17.Final"
+ext["reactor-core.version"] = "3.8.7"
 ext["spring-framework.version"] = "7.0.9"
 
 group = "group.phorus"
@@ -71,6 +72,9 @@ configurations.configureEach {
         }
         if (requested.group == "org.jsoup" && requested.name == "jsoup") {
             useVersion("1.23.2")
+        }
+        if (requested.group == "io.projectreactor" && requested.name == "reactor-core") {
+            useVersion("3.8.7")
         }
         if (requested.group == "org.springframework.data" && requested.name == "spring-data-commons") {
             useVersion("4.0.6")
