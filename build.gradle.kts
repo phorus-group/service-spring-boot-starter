@@ -75,6 +75,9 @@ configurations.configureEach {
         if (requested.group == "org.springframework.data" && requested.name == "spring-data-commons") {
             useVersion("4.0.6")
         }
+        if (requested.group == "io.projectreactor" && requested.name == "reactor-core") {
+            useVersion("3.8.7")
+        }
     }
 }
 
